@@ -5,26 +5,26 @@
 class Talon < Formula
   desc "Multi-frontend AI agent with full tool access, streaming, cron jobs, and plugins"
   homepage "https://github.com/thefalconry/talon"
-  version "5.39.5"
+  version "5.41.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/thefalconry/talon/releases/download/v5.39.5/talon-darwin-arm64"
-      sha256 "9a1a1a24462c53a763fb088af6537205f8bab8c997c7abbdd666799d83479a37"
+      url "https://github.com/thefalconry/talon/releases/download/v5.41.0/talon-darwin-arm64"
+      sha256 "b616bc2381f1c847c1f48595f842aebf3b5cd4faac06e490854c32bbb609bda1"
     else
-      url "https://github.com/thefalconry/talon/releases/download/v5.39.5/talon-darwin-x64"
-      sha256 "5629c254357c3443d3c7929992f65b7b04eff92b8ae6a49eed7b533b8ad0ca29"
+      url "https://github.com/thefalconry/talon/releases/download/v5.41.0/talon-darwin-x64"
+      sha256 "85e78864e9b53720c38e7098d86dec9ed68898f3675b13cc01f633962c039180"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/thefalconry/talon/releases/download/v5.39.5/talon-linux-arm64"
-      sha256 "5b4f5a1fc32687539b560c35a8c669641e8ab1b2c68d748f3b160ac2d64b000a"
+      url "https://github.com/thefalconry/talon/releases/download/v5.41.0/talon-linux-arm64"
+      sha256 "3e5f08e7f578343b024d7c76b38dfb28e8ce96b99b1da89ca606cc312950b60b"
     else
-      url "https://github.com/thefalconry/talon/releases/download/v5.39.5/talon-linux-x64"
-      sha256 "0bba9d6fc359327b26390a3c16b54af92411fdc2324ea3b9b0dc4af415dc6687"
+      url "https://github.com/thefalconry/talon/releases/download/v5.41.0/talon-linux-x64"
+      sha256 "d2d760a9d95fe0b92cd56166504f574b19e47081414af4c6656cb385573c0b32"
     end
   end
 
